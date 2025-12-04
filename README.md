@@ -1,16 +1,14 @@
-## Hi there 👋
+### Über Schlosshelden Mannheim
 
-<!--
-**Schlosshelden/Schlosshelden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Wir sind Ihr lokaler **Schlüsseldienst in Mannheim** und der Rhein-Neckar-Region.
 
-Here are some ideas to get you started:
+- ⏱ **Schnell:** In 20-30 Minuten vor Ort.
+- 💶 **Fair:** Festpreise ab 69 €.
+- 🛡 **Sicher:** Einbruchschutz & Sicherheitsberatung.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Kontakt:**
+📞 0179 224 9486
+🌐 [Webseite besuchen](https://www.schlosshelden247.de)
+
+---
+⚖️ [Impressum & Rechtliches](https://www.schlosshelden247.de/copy-of-german-imprint/)
